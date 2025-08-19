@@ -1,0 +1,96 @@
+#
+# Copyright (C) 2016+ AzerothCore <www.azerothcore.org>, released under GNU AGPL v3 license: https://github.com/azerothcore/azerothcore-wotlk/blob/master/LICENSE-AGPL3
+#
+
+[worldserver]
+
+########################################
+# Chaos Creature Module Configuration
+########################################
+#
+#    ChaosCreature.Enable
+#        Description: Enable the Chaos Creature module
+#        Default:     1 - Enabled
+#                     0 - Disabled
+#
+
+ChaosCreature.Enable = 1
+
+#
+#    ChaosCreature.CreatureCount
+#        Description: Base number of creatures to spawn when a player levels up
+#        Note: The actual number scales with player level (base + level/10)
+#        Default:     3
+#
+
+ChaosCreature.CreatureCount = 3
+
+#
+#    ChaosCreature.SpawnRadius
+#        Description: Maximum radius (in yards) from player where creatures will spawn
+#        Default:     15
+#
+
+ChaosCreature.SpawnRadius = 15
+
+#
+#    ChaosCreature.TimeLimit
+#        Description: Time limit (in seconds) to defeat all spawned creatures for talent point reward
+#        Default:     60
+#
+
+ChaosCreature.TimeLimit = 60
+
+#
+#    ChaosCreature.MinSpawnRadius
+#        Description: Minimum radius (in yards) from player where creatures will spawn
+#        Default:     5
+#
+
+ChaosCreature.MinSpawnRadius = 5
+
+#
+#    ChaosCreature.UseRandomHostileCreatures
+#        Description: Use random hostile creatures instead of the configured list
+#        Note: When enabled, spawns random hostile creatures from a curated pool
+#              When disabled, uses CreatureEntries list below
+#        Default:     1 - Enabled (random hostile creatures)
+#                     0 - Disabled (use CreatureEntries list)
+#
+
+ChaosCreature.UseRandomHostileCreatures = 1
+
+#
+#    ChaosCreature.CreatureEntries
+#        Description: Comma-separated list of creature entry IDs to spawn (will pick randomly)
+#        Note: Only used when UseRandomHostileCreatures is disabled
+#        Default:     "299,1984,2034,2069,2237,2384"
+#
+
+ChaosCreature.CreatureEntries = "299,1984,2034,2069,2237,2384"
+
+#
+#    ChaosCreature.ScaleWithLevel
+#        Description: Scale creature level with player level
+#        Default:     1 - Enabled
+#                     0 - Disabled
+#
+
+ChaosCreature.ScaleWithLevel = 1
+
+#
+#    ChaosCreature.AnnounceChallenge
+#        Description: Announce the chaos challenge to the player
+#        Default:     1 - Enabled
+#                     0 - Disabled
+#
+
+ChaosCreature.AnnounceChallenge = 1
+
+#
+#    ChaosCreature.TalentPointReward
+#        Description: Number of talent points to award on successful completion
+#        Default:     1
+#
+
+ChaosCreature.TalentPointReward = 1
